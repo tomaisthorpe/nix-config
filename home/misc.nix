@@ -1,8 +1,15 @@
 {
   pkgs,
+  blender-nixpkgs,
   isDesktop ? false, # Add the parameter with default value
   ...
 }:
+let
+  blenderPkgs = import blender-nixpkgs {
+    system = pkgs.stdenv.hostPlatform.system;
+    config.allowUnfree = true;
+  };
+in
 {
   home.packages =
     with pkgs;
@@ -72,7 +79,7 @@
 
         godot
 
-        (blender.override {
+        (blenderPkgs.blender.override {
           cudaSupport = true;
         })
 

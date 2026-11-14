@@ -5,6 +5,9 @@
     # Official NixOS package source, using nixos-unstable branch here
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
+    # Blender 5.2.3: keep Blender and its build dependencies fixed across updates.
+    blender-nixpkgs.url = "github:NixOS/nixpkgs/d4f25a3e562008648d45bcf2d70bcc7422cad84e";
+
     # Yaak 2026.5.0 from https://github.com/NixOS/nixpkgs/pull/548416
     yaak-nixpkgs.url = "github:tomaisthorpe/nixpkgs/ddd5c5cafb088c48501336a6455ea29567e1fd81";
 
