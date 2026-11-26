@@ -365,6 +365,13 @@ in
       },
     })
 
+    -- Godot's embedded game wrapper should float; keep the main editor tiled.
+    hl.window_rule({
+      match = { class = "Godot", title = ".*[(]DEBUG[)]" },
+      float = true,
+      suppress_event = "maximize",
+    })
+
     hl.monitor({ output = "", mode = "preferred", position = "auto", scale = 1 })
     ${lib.optionalString isDesktop ''
       hl.monitor({ output = "DP-2", mode = "preferred", position = "0x0", scale = 1 })
