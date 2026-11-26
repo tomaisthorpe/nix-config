@@ -4,6 +4,9 @@ return {
     opts = {
       ensure_installed = {
         "bash",
+        "gdscript",
+        "gdshader",
+        "godot_resource",
         "html",
         "javascript",
         "json",
@@ -39,6 +42,10 @@ return {
     "neovim/nvim-lspconfig",
     opts = {
       servers = {
+        -- Godot provides the language server while the project is open.
+        gdscript = {
+          mason = false,
+        },
         gopls = {
           settings = {
             gopls = {
