@@ -40,6 +40,7 @@
     shellAliases = {
       j = "z";
       gap = "git add --patch .";
+      nvim-server = "nvim --listen /tmp/nvim.sock";
     };
   };
 
