@@ -1,5 +1,22 @@
 return {
   {
+    "teatek/gdscript-extended-lsp.nvim",
+    lazy = false,
+    opts = {
+      picker = "snacks",
+      view_type = "vsplit",
+    },
+    keys = {
+      {
+        "<leader>cG",
+        function()
+          require("gdscript-extended-lsp").pick()
+        end,
+        desc = "Godot Class Documentation",
+      },
+    },
+  },
+  {
     "nvim-treesitter/nvim-treesitter",
     opts = {
       ensure_installed = {
